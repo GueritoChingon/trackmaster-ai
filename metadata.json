@@ -1,0 +1,7 @@
+{
+  "name": "TrackMaster AI",
+  "description": "An AI-powered coach for sim racers. Get detailed corner-by-corner track guides, car setup advice, video analysis, and real-time voice assistance to master any track.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
